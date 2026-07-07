@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/arvore-binaria.iml" filepath="$PROJECT_DIR$/.idea/arvore-binaria.iml" />
+      <module fileurl="file://$PROJECT_DIR$/arvore-binaria-pesquisa/arvore-binaria-pesquisa.iml" filepath="$PROJECT_DIR$/arvore-binaria-pesquisa/arvore-binaria-pesquisa.iml" />
+    </modules>
+  </component>
+</project>
